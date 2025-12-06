@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic OS Calculator</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f4; }
+        .calculator { border: 1px solid #ccc; padding: 15px; width: 300px; background-color: white; }
+        h3 { border-bottom: 2px solid #007bff; padding-bottom: 5px; }
+        #history { max-height: 200px; overflow-y: scroll; border: 1px solid #ddd; padding: 10px; margin-top: 10px; }
+        #history p { margin: 3px 0; border-bottom: 1px dotted #eee; padding-bottom: 2px; }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h2>OS Calculator</h2>
+        <p>Current Result: <strong id="result">0</strong></p>
+        
+        <input type="number" id="num1" placeholder="Number 1" value="10">
+        <input type="number" id="num2" placeholder="Number 2" value="5">
+        <br><br>
+        <button onclick="calculate('+')">Add (+)</button>
+        <button onclick="calculate('-')">Subtract (-)</button>
+        <button onclick="calculate('*')">Multiply (*)</button>
+        <button onclick="calculate('/')">Divide (/)</button>
+
+        <h3>Calculation History</h3>
+        <div id="history">
+            <p>History will appear here...</p>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
